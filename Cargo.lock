@@ -1552,9 +1552,9 @@ dependencies = [
 
 [[package]]
 name = "tokio-modbus"
-version = "0.14.0"
+version = "0.16.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "033b1b9843d693c3543e6b9c656a566ea45d2564e72ad5447e83233b9e2f3fe1"
+checksum = "bdd5def942f13ebaebe636834026213ad9501e1cbd77687545cc08af4febd8a8"
 dependencies = [
  "async-trait",
  "byteorder",
@@ -1563,7 +1563,7 @@ dependencies = [
  "futures-util",
  "log",
  "smallvec",
- "thiserror 1.0.69",
+ "thiserror 2.0.5",
  "tokio",
  "tokio-util",
 ]
