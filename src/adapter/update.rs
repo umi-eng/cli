@@ -9,7 +9,7 @@ use super::list::list_devices;
 
 pub async fn command(
     mut output: impl std::io::Write,
-    options: UpdateOptions,
+    _options: UpdateOptions,
 ) -> anyhow::Result<()> {
     write_with_header(&mut output, "Finding latest firmware...".green(), " ");
 
