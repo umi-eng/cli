@@ -14,7 +14,7 @@ anyhow = "1.0.81"
 clap = { version = "4.5.2", features = ["derive"] }
 open = "5.1.2"
 tokio = { version = "1.37.0", features = ["full", "net"] }
-reqwest = { version = "0.12.4", features = ["json"] }
+reqwest = { version = "0.13.5", features = ["json"] }
 serde_json = "1.0.117"
 serde = { version = "1.0.202", features = ["derive"] }
 colored = "2.1.0"
