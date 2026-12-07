@@ -52,17 +52,18 @@ pub async fn command(
 
     write_with_header(&mut output, "Finding devices...".green(), " ");
 
-    let devices = list_devices()?;
+    let devices = list_devices().await?;
 
     if devices.is_empty() {
         return Err(Error::msg("No Adapter devices found."));
     }
 
     write_with_header(&mut output, "Loading new firmware...".green(), " ");
-    let device = devices.first().unwrap().open()?;
-    let interface = device.claim_interface(4)?; // todo: find proper interface number.
-    let mut dfu =
-        dfu_nusb::DfuNusb::open(device, interface, 0)?.into_async_dfu();
+    let device = devices.first().unwrap().open().await?;
+    let interface = device.claim_interface(4).await?; // todo: find proper interface number.
+    let dfu = dfu_nusb::DfuNusb::open(device, interface, 0)
+        .await?
+        .into_async_dfu();
     dfu.download_from_slice(&firmware).await?;
 
     write_with_header(&mut output, "Done...".green(), " ");

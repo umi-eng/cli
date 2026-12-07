@@ -19,7 +19,7 @@ serde_json = "1.0.117"
 serde = { version = "1.0.202", features = ["derive"] }
 colored = "3.1.1"
 tokio-modbus = "0.16.1"
-dfu-nusb = "0.1.1"
+dfu-nusb = "0.2.0"
 nusb = "0.2.9"
 
 # The profile that 'cargo dist' will build with
